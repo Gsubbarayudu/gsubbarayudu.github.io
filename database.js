@@ -1783,5 +1783,125 @@ const studentDatabase = [
   date: "29 June, 2026",
   issuer: "Avinash Royal",
   hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26A75",
+  name: "NICHANAKOLA RAJU",
+  course: "Artificial Intelligence",
+  date: "29 June, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26A76",
+  name: "GODUGU AJAY",
+  course: "Artificial Intelligence",
+  date: "29 June, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26A80",
+  name: "SHAIK MOHAMMED KAIF",
+  course: "VLSI DESIGN",
+  date: "29 June, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26E74",
+  name: "ASHOK RODDA",
+  course: "EMBEDDED SYSTEMS",
+  date: "29 June, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26N01",
+  name: "Dhanyasi Varun kumar",
+  course: "ML with AI",
+  date: "29 June, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26N02",
+  name: "SENAPURI SRAVAN KUMAR",
+  course: "ML with AI",
+  date: "29 June, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26N03",
+  name: "DASARI SUMAN ",
+  course: "ML with AI",
+  date: "29 June, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26N04",
+  name: "BANDELA VAMSI",
+  course: "ML with AI",
+  date: "29 June, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26N05",
+  name: "Peddireddy Sumanandini",
+  course: "FULL STACK DEVELOPMENT",
+  date: "29 June, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26N06",
+  name: "Pasupuleti Veera Avinash Royal",
+  course: "3-Day Workshop on AWS, Microsoft Azure, Google Cloud, 3-Day Seminar on Quantum Technologies",
+  date: "10 Nov, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26N29",
+  name: "PODILI VAMSI KRISHNA",
+  course: "VLSI DESIGN",
+  date: "29 June, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26N30",
+  name: "REKKALA VENKATA PRASAD REDDY",
+  course: "VLSI DESIGN",
+  date: "29 June, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26N31",
+  name: "NAGENDLA THARUN KUMAR",
+  course: "MERN STACK DEVELOPMENT",
+  date: "29 June, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26N32",
+  name: "KANDUKURU AADI NARAYANA",
+  course: "DATA ANALYTICS",
+  date: "29 June, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
+},
+{
+  id: "SR26N33",
+  name: "RELANGI AKHIL GOWD",
+  course: "VLSI DESIGN",
+  date: "29 June, 2026",
+  issuer: "Avinash Royal",
+  hasCertificate: true, // false = PDF has NOT been uploaded yet
 }
 ];
